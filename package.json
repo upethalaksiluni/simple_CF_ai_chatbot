@@ -1,0 +1,28 @@
+{
+  "name": "cf_ai_chatbot",
+  "version": "1.0.0",
+  "description": "AI-powered chatbot using Cloudflare Workers AI with Llama 3.3",
+  "main": "workers/worker.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail",
+    "test": "wrangler dev --test"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "ai",
+    "chatbot",
+    "llama"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@cloudflare/workers-types": "^4.20241127.0",
+    "@cloudflare/ai": "^1.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "^3.82.0"
+  }
+}

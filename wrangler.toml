@@ -1,0 +1,26 @@
+name = "cf_ai_chatbot"
+main = "workers/worker.js"
+compatibility_date = "2025-10-04"
+
+# Static assets configuration
+[assets]
+directory = "./pages"
+binding = "ASSETS"
+
+# Workers AI binding
+[ai]
+binding = "AI"
+
+# KV namespace for session storage (optional - uncomment and add your namespace ID)
+# [[kv_namespaces]]
+# binding = "CHAT_MEMORY"
+# id = "your_kv_namespace_id"
+
+# Environment for production
+[env.production]
+name = "cf_ai_chatbot_prod"
+route = "chatbot.yourdomain.com/*"
+
+# Environment for staging
+[env.staging]
+name = "cf_ai_chatbot_staging"
